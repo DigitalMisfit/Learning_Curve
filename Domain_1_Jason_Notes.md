@@ -54,11 +54,23 @@
 - Multiple AWS Accounts
 - Enforce Security Standards
 - Automation - Monitor, Alert, Action
+
 ---
 ---
 ---
+
 - AWS Cloudtrail
 - Amazon Cloudwatch
 - AWS Organizations
 - *permissions*
+
+
+
+---
+---
+---
+---
+---
+
+
 
